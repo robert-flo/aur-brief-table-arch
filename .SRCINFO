@@ -1,0 +1,13 @@
+pkgbase = brief-table
+	pkgdesc = Go terminal table renderer for the brief workflow
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/robert-flo/aur-brief-table
+	arch = x86_64
+	license = MIT
+	makedepends = go
+	options = !debug
+	source = brief-table-801e9df24cd082207635a40442e456251166a2a2.tar.gz::https://github.com/robert-flo/aur-brief-table/archive/801e9df24cd082207635a40442e456251166a2a2.tar.gz
+	sha256sums = bf6d7bcaf00577fe3b82dc1fa55224634f3a822d5b65154feb13b22b2f5a72a8
+
+pkgname = brief-table
